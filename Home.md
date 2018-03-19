@@ -1,0 +1,33 @@
+Bienvenue sur **ma** Compliation de site parlant d'Agile, de Lean et bientôt d'_innovation sociale et environnementale !_
+
+Je ne veux pas remplacer Google (perso j'utilise ecosia.org) ou encore remplacer la fonction "favorite" de votre navigateur mais juste lister les sites utiles... 
+**bien sur, n'hésitez pas à contribuer, commenter, ...**
+
+**Les communautés qui m'aident au quotidien:**
+https://www.meetup.com/fr-FR/School_of_PO/
+https://www.meetup.com/fr-FR/FlowCon-France-Meetup/
+
+
+**Les coach agiles de mon entourage:**
+Pablo Perron : http://www.areyouagile.com
+Dragos Dreptate : http://www.andwhatif.fr
+Samuel Retière : 
+Collectif Ajiro : http://ajiro.fr/articles/
+
+
+**Blog de coachs "(re)connus"**
+* Un de mes favoris, tant je trouve qu'il a une grande capacité à vulgariser ces propos et a être percutant (de nombreux coach dans le collectif crisp.se valent le détour d'ailleur):
+https://blog.crisp.se/author/henrikkniberg
+
+* Jurgen Appelo : http://noop.nl/2017/12/top-150-books-for-startup-founders-and-entrepreneurs.html
+
+
+**Blog de cabinet de conseil:**
+http://blog.wemanity.com
+http://blog.xebia.fr/
+https://blog.octo.com/
+https://www.novencia.com/blog/
+
+
+quelques sites des listes
+http://chrisdeniaud.com/wikiAGFr/index.php?title=Jeux
