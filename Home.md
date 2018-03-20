@@ -42,11 +42,12 @@ https://blog.crisp.se/author/henrikkniberg
 Un peu de pub gratis pour les boites qui ont un savoir faire dans le domaine:
 
 **Blog de cabinet de conseil:**
-http://blog.wemanity.com
-http://blog.xebia.fr/
-https://blog.octo.com/
-https://www.novencia.com/blog/
+* http://blog.wemanity.com
+* http://blog.xebia.fr/
+* https://blog.octo.com/
+* https://www.novencia.com/blog/
 
 
 quelques sites des listes
-http://chrisdeniaud.com/wikiAGFr/index.php?title=Jeux
+* Top Agile blogs: https://luis-goncalves.com/top-agile-blogs-2017/
+* Agile Games http://chrisdeniaud.com/wikiAGFr/index.php?title=Jeux
