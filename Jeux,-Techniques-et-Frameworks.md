@@ -10,6 +10,7 @@ Par l'auteur de running lean: https://leanstack.com/welcome
 
 
 **Techniques **
+[Ma liste d'outil ou techniques]
 
 Par les auteurs des innovation games:
 http://www.innovationgames.com/the-innovation-games/
