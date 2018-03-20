@@ -4,7 +4,7 @@ Bienvenue sur **ma compliation agile** (Agile, de Lean) et bientôt **d'innovati
 * [Cv en cours](https://sebtissot.github.io/index.html)
 * [Ma galerie photo 📷 ](https://www.flickr.com/photos/sebtis/)
 
-Je ne veux pas remplacer Google (perso j'utilise [ecosia.org](www.ecosia.org)) ou encore remplacer la fonction "Add to favorite" de votre navigateur préféré mais simplement compiler les sites ou [pratiques et outil](Ma-liste-de-technique-outil) que j'utilise... 
+Je ne veux pas remplacer Google (perso j'utilise [ecosia.org](http://www.ecosia.org)) ou encore remplacer la fonction "Add to favorite" de votre navigateur préféré mais simplement compiler les sites ou [pratiques et outil](Ma-liste-de-technique-outil) que j'utilise... 
 
 **bien sur, n'hésitez pas à me contacter pour contribuer, commenter, ...**
 
