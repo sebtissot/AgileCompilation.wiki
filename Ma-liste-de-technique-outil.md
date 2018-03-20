@@ -10,3 +10,5 @@
 ## Decoupage et exploration des options
 * IMPACT MAPPING
 * STORY MAPPING
+
+[Home](../home)
