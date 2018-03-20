@@ -11,4 +11,4 @@
 * IMPACT MAPPING
 * STORY MAPPING
 
-[Home](../home)
+[Home](../)
