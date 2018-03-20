@@ -10,19 +10,19 @@ Je ne veux pas remplacer Google (perso j'utilise ecosia.org) ou encore remplacer
 ***
 
 **Les communautés qui m'aident au quotidien:**
-https://schoolofpo.com/meetups/
-https://www.meetup.com/fr-FR/FlowCon-France-Meetup/
-https://enjoyagile.slack.com/home
+* https://schoolofpo.com/meetups/
+* https://www.meetup.com/fr-FR/FlowCon-France-Meetup/
+* https://enjoyagile.slack.com/home
 
 
 ***
 
-**Les coach agiles de mon entourage:**
-Pablo Pernot : http://www.areyouagile.com
-Dragos Dreptate : http://www.andwhatif.fr
-Samuel Retière : 
-Collectif Ajiro : http://ajiro.fr/articles/
-Lucie http://lucyinthescrum.com/toolbox/
+**Les coach agiles que j'ai croisé:**
+* Pablo Pernot : http://www.areyouagile.com
+* Dragos Dreptate : http://www.andwhatif.fr 
+* Collectif Ajiro : http://ajiro.fr/articles/
+* Lucie http://lucyinthescrum.com/toolbox/
+
 
 ***
 
