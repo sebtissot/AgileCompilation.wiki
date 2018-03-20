@@ -1,6 +1,7 @@
-Bienvenue sur **ma** Compliation de site parlant d'Agile, de Lean et bientôt d'_innovation sociale et environnementale !_
-[LinkedIn](https://www.linkedin.com/in/sebtissot-agile/)
-[Cv en cours](https://sebtissot.github.io/index.html)
+Bienvenue sur **ma compliation agile** (Agile, de Lean) et bientôt **d'innovation sociale et environnementale !**
+
+> [LinkedIn](https://www.linkedin.com/in/sebtissot-agile/)
+> [Cv en cours](https://sebtissot.github.io/index.html)
 
 Je ne veux pas remplacer Google (perso j'utilise ecosia.org) ou encore remplacer la fonction "favorite" de votre navigateur mais juste lister les sites utiles... 
 **bien sur, n'hésitez pas à contribuer, commenter, ...**
@@ -17,10 +18,11 @@ https://enjoyagile.slack.com/home
 ***
 
 **Les coach agiles de mon entourage:**
-Pablo Perron : http://www.areyouagile.com
+Pablo Pernot : http://www.areyouagile.com
 Dragos Dreptate : http://www.andwhatif.fr
 Samuel Retière : 
 Collectif Ajiro : http://ajiro.fr/articles/
+Lucie http://lucyinthescrum.com/toolbox/
 
 ***
 
@@ -29,6 +31,11 @@ Collectif Ajiro : http://ajiro.fr/articles/
 https://blog.crisp.se/author/henrikkniberg
 
 * Jurgen Appelo : http://noop.nl/2017/12/top-150-books-for-startup-founders-and-entrepreneurs.html
+
+* Alistair Cockburn : http://alistair.cockburn.us/7+Properties+of+Highly+Successful+Projects+from+Crystal+Clear
+
+* Roman Pichler : https://www.romanpichler.com/tools/product-owner-guide/
+
 
 ***
 
