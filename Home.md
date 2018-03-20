@@ -1,7 +1,8 @@
 Bienvenue sur **ma compliation agile** (Agile, de Lean) et bientôt **d'innovation sociale et environnementale !**
 
-> [LinkedIn](https://www.linkedin.com/in/sebtissot-agile/)
-> [Cv en cours](https://sebtissot.github.io/index.html)
+* [LinkedIn](https://www.linkedin.com/in/sebtissot-agile/)
+* [Cv en cours](https://sebtissot.github.io/index.html)
+* [Ma galerie photo 📷 ](https://www.flickr.com/photos/sebtis/)
 
 Je ne veux pas remplacer Google (perso j'utilise ecosia.org) ou encore remplacer la fonction "favorite" de votre navigateur mais juste lister les sites utiles... 
 **bien sur, n'hésitez pas à contribuer, commenter, ...**
