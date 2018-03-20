@@ -46,6 +46,8 @@ Un peu de pub gratis pour les boites qui ont un savoir faire dans le domaine:
 * http://blog.xebia.fr/
 * https://blog.octo.com/
 * https://www.novencia.com/blog/
+* http://www.ux-republic.com/blog/
+
 
 
 quelques sites des listes
