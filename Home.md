@@ -57,9 +57,10 @@ Un peu de pub gratis pour les boites qui ont un savoir faire dans le domaine:
 * https://blog.octo.com/
 * https://www.novencia.com/blog/
 * http://www.ux-republic.com/blog/
-
-
+* http://www.arolla.fr/blog/
+* ... je ne vais peut-être pas lister toutes les SSII 🌕 
 
 quelques sites des listes
 * Top Agile blogs: https://luis-goncalves.com/top-agile-blogs-2017/
 * Agile Games http://chrisdeniaud.com/wikiAGFr/index.php?title=Jeux
+* in progress
