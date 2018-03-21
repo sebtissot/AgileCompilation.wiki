@@ -1,8 +1,11 @@
-## Scrum
+## Frameworks et guide
+### Scrum
 Je ne vais m’étaler sur ce framework ultra documenté.
 
+### Kanban
+ce n'est pas un framework mais un système d'amelioration, je vais donc en dédier une page [Kanban](./Kanban)
 
-## Frameworks et guide
+
 ### Lean Startup
 * Eric Ries - Lean Startup
 * Adaptation pragmatique Ash Maurya "Running lean"
@@ -33,4 +36,3 @@ https://conteneo.co/solutions/
 
 Jeux
 http://tastycupcakes.org/category/agile/
-
