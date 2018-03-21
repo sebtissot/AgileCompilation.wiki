@@ -11,6 +11,8 @@ http://www.morisseauconsulting.com/kanban/
 ## La conf en france si vous vous intéressez au Kanban:
 [Flow Conference France 2018](http://flowcon.fr)
 
+A titre individuel, avec les collègues Damien puis Luc, j'ai mis en place une formation sur la base du Kanban Thinking pour la conference qu'on peut trouver en ligne : [ici](http://prezi.com/irmfwzflpe7s/?utm_campaign=share&utm_medium=copy)
+
 ***
 
 **Principes :**
@@ -25,3 +27,8 @@ http://www.morisseauconsulting.com/kanban/
 * Gestion du flux
 * Rendre les normes de processus explicites
 * Utiliser des modèles pour reconnaître les opportunités d’amélioration
+
+
+
+### Other kanban ref
+* Kanban Kick start
