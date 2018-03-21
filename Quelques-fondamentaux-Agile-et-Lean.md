@@ -21,13 +21,10 @@ Cet ouvrage a poser les base de l'application des principes Lean dans le develop
 
 ### Kanban 
 je dédie une page a ce sujet (sachant qu'il y a un beaucoup a dire)
-[Kanban](./Kanba)
+[Kanban](./Kanban)
 
 ### Toyota Kata
 Framework d'amelioration continue passé sur 3 grands étapes:
 * identifier la situation actuelle et la situation rêvée.
 * identifier les actions en mode Baby Step et l'état intermédiaire souhaité
 * Appliquer la roue de Deming pour atteindre ces situations souhaitées.
-
-### Other kanban ref
-* Kanban Kick start
