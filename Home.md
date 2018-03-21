@@ -51,7 +51,8 @@ https://blog.crisp.se/author/henrikkniberg
 Un peu de pub gratis pour les boites qui ont un savoir faire dans le domaine:
 
 **Blog de cabinet de conseil:**
-* http://blog.wemanity.com
+* [Wemanity](http://blog.wemanity.com)
+* [BeNext](http://www.areyouagile.com/pages/blogs.html)
 * http://blog.xebia.fr/
 * https://blog.octo.com/
 * https://www.novencia.com/blog/
