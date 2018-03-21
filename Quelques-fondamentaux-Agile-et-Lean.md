@@ -10,6 +10,20 @@
 
 ### 12 Principes
 
+## LEAN
+### Toyota Production System
+En 1937, Kiichiro Toyoda met en place le principe Juste-à-temps ("Just in time", JIT). À partir des années 1940, il collabore avec son cousin et confident, Eiji Toyoda, pour systématiser le JIT et rattraper le retard sur les États-Unis.
 
-## Lean Software Develeopment
-Cet ouvrage a poser les base de l'applicationdes principes Lean dans l'industrie du software
+Plus tard, 1947-1950 [Sir Edward Deming](https://fr.wikipedia.org/wiki/W._Edwards_Deming) inspire les ingenieurs Japonnais de Toyota dans la création du fameux TPS (Toyota Production System)
+
+### Lean Software Develeopment
+Cet ouvrage a poser les base de l'application des principes Lean dans le developpement de produit logiciel
+
+### Kanban for IT de D. Anderson
+
+### Kanban Thinking
+
+### Toyota Kata
+
+### Other kanban ref
+* Kanban Kick start
