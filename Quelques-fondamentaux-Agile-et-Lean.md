@@ -19,11 +19,15 @@ Plus tard, 1947-1950 [Sir Edward Deming](https://fr.wikipedia.org/wiki/W._Edward
 ### Lean Software Develeopment
 Cet ouvrage a poser les base de l'application des principes Lean dans le developpement de produit logiciel
 
-### Kanban for IT de D. Anderson
-
-### Kanban Thinking
+### Kanban 
+je dédie une page a ce sujet (sachant qu'il y a un beaucoup a dire)
+[Kanban](./Kanba)
 
 ### Toyota Kata
+Framework d'amelioration continue passé sur 3 grands étapes:
+* identifier la situation actuelle et la situation rêvée.
+* identifier les actions en mode Baby Step et l'état intermédiaire souhaité
+* Appliquer la roue de Deming pour atteindre ces situations souhaitées.
 
 ### Other kanban ref
 * Kanban Kick start
