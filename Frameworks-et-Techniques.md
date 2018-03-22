@@ -26,11 +26,16 @@ Par l'auteur de running lean: https://leanstack.com/welcome
 * LeSS
 * Sptify (je sais ! ce n'est pas un framework c'est juste un retour d'experience mais bien expliqué)
 
-**Techniques **
+# Techniques
 [Ma liste d'outil ou techniques](Ma-liste-de-technique-outil)
+
+#### Persona
+
+#### Impact Mapping
+
+#### Story Mapping
+
 
 Par les auteurs des innovation games:
 http://www.innovationgames.com/the-innovation-games/
 https://conteneo.co/solutions/
-
-#### Persona
