@@ -11,4 +11,4 @@
 ### 2 grands volet avec un pivot entre les deux
 #### "Definir l'idée" ... on pourrait dire plutot essayer d'expliquer (ou d'exprimer) les elements qui constitue un Lean Canvas:
 * Quel problem cherche t on a resoudre ?
-* Qui a le probleme ? Dans cette section, on essaye d'identifier des segments d'utilisateurs pour connaitre les gens a interroger [voir les persona](./Technique#Persona)
+* Qui a le probleme ? Dans cette section, on essaye d'identifier des segments d'utilisateurs pour connaitre les gens a interroger [voir les persona](./Frameworks et Techniques#Persona)
