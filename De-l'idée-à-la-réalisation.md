@@ -37,3 +37,8 @@ voici quelques techniques qui vont nous aider ici:
 #### Mesurer l'impact
 * Usage
 * Key Metrcis (Funel : AARR)
+
+### Prise de decision sur la suite de l'idée
+1. Continuer et deveopper une nouvelle feature
+2. Pivoter et revoir les options possibles
+3. Stopper l'initiative
