@@ -1,1 +1,1 @@
-![home](./home.png)
+![../home.png](../wiki/home)
