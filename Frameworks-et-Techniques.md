@@ -33,6 +33,4 @@ Par les auteurs des innovation games:
 http://www.innovationgames.com/the-innovation-games/
 https://conteneo.co/solutions/
 
-
-Jeux
-http://tastycupcakes.org/category/agile/
+#### Perona
