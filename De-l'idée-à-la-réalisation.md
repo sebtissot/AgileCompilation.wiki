@@ -8,7 +8,32 @@
 * Ce qu'on ne sait pas qu'on ne sait pas (ah ah ! ben la on a interet a experimenter si on veux reduire ce champs)
 
 ## Description du model et des etapes
-### 2 grands volet avec un pivot entre les deux
-#### "Definir l'idée" ... on pourrait dire plutot essayer d'expliquer (ou d'exprimer) les elements qui constitue un Lean Canvas:
+### 2 grands volets avec un pivot entre les deux
+#### Identifier, prioriser les idées, les sujets
+
+#### "Cadre l'idée" ... reflechir, exprimer, challenger les premiers éléments qui constituent le Lean Canvas:
 * Quel problem cherche t on a resoudre ?
-* Qui a le probleme ? Dans cette section, on essaye d'identifier des segments d'utilisateurs pour connaitre les gens a interroger [voir les persona](./Frameworks-et-Techniques#Persona)
+* Qui a le probleme ? Dans cette section, on essaye d'identifier des segments d'utilisateurs pour connaitre les gens a interroger [voir les persona](./Frameworks-et-Techniques#persona)
+#### Definir l'impact attendus
+* Quels elements nous permettrons de dire que c'est un succés
+
+_`cela semble difficile de dissocier ces 3 premiers points. Dans une approche lean, il va de soit qu'il ne faut pas passer des semaines sur ces etapes`_
+
+#### Definir les options qui peuvent nous permettre de repondre au probleme, ou dans un premier temps apprendre sur le sujet, les problemes, les utilisateurs
+voici quelques techniques qui vont nous aider ici:
+* [IMPACT MAPPING]()
+* [STORY MAPPING]()
+
+#### Def of Ready
+* Clarifier les attendus et critères d'acceptances
+* avoir des User Story qui répondent au mieux au I.N.VE.**S**.T. 
+* Discussion - Behavior Driven Developpement
+
+#### Dev / CI / CD
+* Développer avec des pratiques de Crafstmanship (prendre soin de son code, TDD, Pair prog)
+* Integration continue
+* Déploiement automatique jusqu'à l'environnement que l’équipe aura défini.
+
+#### Mesurer l'impact
+* Usage
+* Key Metrcis (Funel : AARR)
