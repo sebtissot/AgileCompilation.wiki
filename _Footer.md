@@ -1,1 +1,1 @@
-[../Home.png](../wiki/home)
+|Seb Tissot 2018 |      |![Acceuil](../Home.png) [ici](../wiki/home)|
