@@ -10,14 +10,15 @@
 
 ### 12 Principes
 1. Our highest priority is to satisfy the customer through early and continuous delivery of valuable software.
-On parle d'une approche __Client centric__.
+* On parle d'une approche __Client centric__ reprise dans de nombreuses methodes/framework et en particlier [Design Thinking]()
+* Si on veut satisfaire le client, il faut mettre en place une boucle de feedback reguliere.
 
 2. Welcome changing requirements, even late in development. Agile processes harness change for the customer’s competitive advantage.
 Prendre un virage, pivoter ou simplement s'adapter a un besoin qui se clarifie... facile a dire, pas si simple. Pour cela il nous faut:
-* Pratiques XP, Crafts
+* Pratiques XP, Craftsmanship
 * Architecture technique découplée
-* Faire Simmple
-* Maitriser sa dette technique
+* Faire Simmple [KISS]()
+* Maitriser sa dette technique [YAGNI](), [Clean Code]() 
 
 3. Deliver working software frequently, from a couple of weeks to a couple of months, with a preference to the shorter timescale.
 * Scrum repond bien a ce principe si on change le "potentially shippable" en "shipped"
