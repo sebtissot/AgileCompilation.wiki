@@ -1,12 +1,30 @@
 ## Creuser une idée de produit
-* Business Model Canvas
-* Lean Canvas
+* Business Model Canvas / Lean Canvas
+    Personellement, j'utilise le site d'Ash Maurya [LeanStack](http://www.leanstack.com)
+
 * UX Warm Up
+   Un template sympa proposé par UX-Republic
 
 ## Framing du besoin
 'Comprendre l'utilisateur {Empathy Map} , {interview orienté probleme}, {Persona}, {Scenario}'
+#### Empathy Map
+
+### Fil pour mener un interview orienté "probleme"
+1. Context
+
+
+#### Pitcher son idée: **Elevator pitch**
+FOR __{target customer}__
+WHO __{customer need}__
+__{Product Name}__ IS A __{market category}__
+THAT __{one key benefit}__
+UNLIKE __{competition}__,
+THE PRODUCT __{unique differentiator}__
 
 ### PERSONA
+
+* UX Warm Up
+   Un template sympa proposé par UX-Republic
 
 
 ## Decoupage et exploration des options
