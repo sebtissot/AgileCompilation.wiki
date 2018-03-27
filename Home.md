@@ -1,19 +1,21 @@
-Bienvenue sur **ma modeste compilation agile** (Agile, de Lean) et bientôt **d'innovation sociale et environnementale !**
+Bienvenue sur **ma modeste compilation agile** (Agile, Lean) et bientôt peut-être **d'innovation sociale et environnementale !**
 
 Je ne veux pas remplacer Google (perso j'utilise [ecosia.org](http://www.ecosia.org)) ou encore remplacer la fonction "Add to favorite" de votre navigateur préféré mais simplement compiler les sites ou pratiques et outil que j'utilise...
 
-**Je n'ai pas la prétention de décrire l'etat de l'art, mais plutot de noté les quelques notions et liens utile pour moi, et donc peut-etre utile pour vous.
-bien sur, n'hésitez pas à me contacter pour contribuer, commenter, ...**
-
-### Sommaire:
-* Acceuil : des liens, des references (pour l'instant un peu en vrac)
-* Les fondamentaux [Lean](./Lean) et [Agile](./Fondamentaux-Agile)
-* [Une petite liste de pratiques et outils](./Techniques-et-outils)
+**Je listerai donc les quelques notions et liens utiles pour moi, et donc peut-être utile pour vous.
+Bien sur, n'hésitez pas à me contacter pour contribuer, commenter, ...**
 
 #### Pour me joindre:
 * [LinkedIn](https://www.linkedin.com/in/sebtissot-agile/)
 * [Cv en cours 📚 ](https://sebtissot.github.io/index.html)
 * [Ma galerie photo 📷 ](https://www.flickr.com/photos/sebtis/)
+
+
+### Sommaire:
+* Accueil : des liens, des références (pour l'instant un peu en vrac)
+* Les fondamentaux [Lean](./Lean) et [Agile](./Fondamentaux-Agile)
+* [Une petite liste de pratiques et outils](./Techniques-et-outils)
+* Un début de fil conducteur pour mener une idée (cyclique il faut partir d'un point et s'arreter a un autre!)
 
 
 ***
