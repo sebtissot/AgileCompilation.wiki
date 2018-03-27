@@ -8,7 +8,7 @@ bien sur, n'hésitez pas à me contacter pour contribuer, commenter, ...**
 ### Sommaire:
 * Acceuil : des liens, des references (pour l'instant un peu en vrac)
 * Les fondamentaux [Lean](./Lean) et [Agile](./Fondamentaux-Agile)
-* [Une petite liste de pratiques et outils](./Ma-liste-de-technique-outil)
+* [Une petite liste de pratiques et outils](./Techniques-et-outils)
 
 #### Pour me joindre:
 * [LinkedIn](https://www.linkedin.com/in/sebtissot-agile/)
