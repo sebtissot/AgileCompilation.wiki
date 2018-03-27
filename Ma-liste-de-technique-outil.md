@@ -20,8 +20,15 @@
 * identifier les options de solution sur chaque étapes du parcours
 * identifier le MVP et plus largement la strategie produit
 
-### Acronym a maitriser
-#### INVEST
+### Acronyme... ah on adore ca ! 
+#### DEEP - 4 Caracteristiques essentiels au product Backlog
+* Detaillé de façon appropriée
+* Emergeant (on le fait evoluer volontairement)
+* Estimé totalement (même si on a aucune idée des grosse patate a moyen terme)
+* Priorisé
+
+#### INVEST - Caracteristique d'une "bonne" User Story
+
 #### AAARR
 
 
