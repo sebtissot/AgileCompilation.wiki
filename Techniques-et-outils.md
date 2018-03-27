@@ -10,7 +10,15 @@
 #### Empathy Map
 
 ### Fil pour mener un interview orienté "probleme"
-1. Context
+1. Acceuil 
+2. A qui on parle (collecter des info demographique)
+3. Raconter l'histoire (contexte du probleme)
+4. demander a graduer les problemes
+5. explore le point de vue du client
+* Open questions
+* écoute active
+* ne pas essayer de vendre une solution
+6. Conclusion
 
 
 #### Pitcher son idée: **Elevator pitch**
