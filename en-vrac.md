@@ -2,10 +2,15 @@
 ## Prise de décision
 ### Mode de prise de décisions
 #### HiPPO
+**Hi**ghest **P**aid **P**erson **O**pinion
+
 #### CONSENSUS
 [Cf wikipedia](https://en.wikipedia.org/wiki/Consensus_decision-making)
+
 #### Vote (majorité par exemple)
+
 #### Constructive disagreement
+
 #### Advice Process
 
 ### Biais congnitifs
@@ -24,5 +29,6 @@ The tendency to be over-optimistic, overestimating favorable and pleasing outcom
 
 
 ## Entreprise libérée
+http://liberteetcie.com/
 
 
