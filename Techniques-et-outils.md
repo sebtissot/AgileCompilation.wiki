@@ -55,7 +55,7 @@ THE PRODUCT __{unique differentiator}__
 
 #### INVEST - Caracteristique d'une "bonne" User Story
 
-#### AAARR
+#### AARRR
 
 
 [Home](../)
