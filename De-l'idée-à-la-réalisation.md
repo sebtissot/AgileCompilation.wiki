@@ -26,7 +26,7 @@ voici quelques techniques qui vont nous aider ici:
 
 #### Def of Ready
 * Clarifier les attendus et critères d'acceptances
-* avoir des User Story qui répondent au mieux au I.N.VE.**S**.T. 
+* avoir des User Story qui répondent au mieux au **I.N.VE.S.T.** 
 * Discussion - Behavior Driven Developpement
 
 #### Dev / CI / CD
@@ -35,10 +35,11 @@ voici quelques techniques qui vont nous aider ici:
 * Déploiement automatique jusqu'à l'environnement que l’équipe aura défini.
 
 #### Mesurer l'impact
-* Usage
-* Key Metrcis (Funel : AARR)
+* Usage (monitorer les fonctions utilisées, les parcours, les rebonds, et peut-etre plus dur mesurer les gains utilisateurs)
+* Key Metrics (Funel : [AARRR]())
 
 ### Prise de decision sur la suite de l'idée
-1. Continuer et deveopper une nouvelle feature
-2. Pivoter et revoir les options possibles
+de manière simplifiée on peut diviser en 3 décisions:
+1. Continuer et developper une nouvelle feature dans la direction de la vision produit initiale
+2. Pivoter et revoir les options possibles (cad changer la vision du produit grace aux enseignements tirés)
 3. Stopper l'initiative
