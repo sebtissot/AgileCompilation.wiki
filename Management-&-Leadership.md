@@ -21,17 +21,17 @@ Parmis les différentes techniques du corpus Management 3.0, certains sont utili
 
 ### Faire SIMPLE et utiliser EOLE
 #### Context et intention 
-**Solution**: décrire les solutions pas les problèmes.
+* **Solution**: décrire les solutions pas les problèmes.
 Il n’y a pas nécessairement de lien logique entre un problème et sa solution. Remplacer l’analyse causale (hypothèses) par une description détaillée de ce qu’on veut (raisons). Il s’agit d’imaginer la situation lorsque le problème a disparu.
-**Interactions**: les solutions sont dans les interactions.
+* **Interactions**: les solutions sont dans les interactions.
 Les effets de la solution se manifestent dans les interactions entre les individus. Les solutions sont des co-constructions. On s’intéresse à ce qui se passe entre les nez, pas entre les oreilles.
-**Maintenant**: examiner ce qui est déjà là
+* **Maintenant**: examiner ce qui est déjà là
 Des éléments de la solution sont très souvent déjà présents. Adopter une attitude de détective pour les trouver.
-**Possibilités**: dans la passé, le présent, le futur
+* **Possibilités**: dans la passé, le présent, le futur
 L’investigation se fait sur les possibilités et leur développement, pas sur ce qui empêche de.
-**Langage**: débarrassé des généralisations et abstractions
+* **Langage**: débarrassé des généralisations et abstractions
 Décrire et montrer sans théoriser une explication. Accumuler des détails descriptifs du cas concret. Utiliser le langage du ‘client’. Repérer les généralisations, les abstractions et les dissoudre par l’accumulation de détails.
-**En situation**: décrire le contexte
+* **En situation**: décrire le contexte
 La signification des mots est leur usage dans un contexte. Chaque situation est différente.
 
 #### EOLE
