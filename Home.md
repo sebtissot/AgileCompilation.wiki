@@ -28,16 +28,17 @@ Bien sur, n'hésitez pas à me contacter pour contribuer, commenter, ...**
 
 ***
 
-**Les coach agiles que j'ai croisé:**
+#### **Les coach agiles que j'ai croisé:**
 * Pablo Pernot : http://www.areyouagile.com
 * Dragos Dreptate : http://www.andwhatif.fr 
 * Collectif Ajiro : http://ajiro.fr/articles/
-* Lucie http://lucyinthescrum.com/toolbox/
-
+* [Lucie]http://lucyinthescrum.com/toolbox/
+* [Oeil de coach](http://www.oeildecoach.com/)
+* [EnjoyAgile](http://enjoyagile.com/)
 
 ***
 
-**Blog de coachs "(re)connus"**
+#### **Blog de coachs "(re)connus"**
 * Un de mes favoris, tant je trouve qu'il a une grande capacité à vulgariser ces propos et a être percutant (de nombreux coach dans le collectif crisp.se valent le détour d'ailleur):
 https://blog.crisp.se/author/henrikkniberg
 
@@ -52,7 +53,7 @@ https://blog.crisp.se/author/henrikkniberg
 
 Un peu de pub gratis pour les boites qui ont un savoir faire dans le domaine:
 
-**Blog de cabinet de conseil:**
+#### Blog de cabinet de conseil:**
 * [Wemanity](http://blog.wemanity.com)
 * [BeNext](http://www.areyouagile.com/pages/blogs.html)
 * http://blog.xebia.fr/
@@ -62,7 +63,11 @@ Un peu de pub gratis pour les boites qui ont un savoir faire dans le domaine:
 * http://www.arolla.fr/blog/
 * ... je ne vais peut-être pas lister toutes les SSII 🌕 
 
-quelques sites des listes
+#### Blogs pour memoire
+* [Coach Agile - Francais](http://coach-agile.com)
+
+
+#### quelques sites des listes
 * Top Agile blogs: https://luis-goncalves.com/top-agile-blogs-2017/
 * Agile Games http://chrisdeniaud.com/wikiAGFr/index.php?title=Jeux
 * in progress
