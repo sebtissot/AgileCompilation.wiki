@@ -64,3 +64,9 @@ tips:
 * quoi d'autre
 * laisser des blancs
 * comment as tu fais ?
+
+
+## Quelques grand principes pris de la formation Leadership élaborée par Gery et Myriam
+### Conversations constructives
+Et si on changer la structure de nos echanges en passant de "Oui mais ..." à "Oui et...".
+Lorsque nous interrogeons un collaborateur, si on utiliser des questions de type "Comment as tu ..."
