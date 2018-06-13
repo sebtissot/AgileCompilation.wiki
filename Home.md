@@ -46,6 +46,8 @@ Bien sur, n'hésitez pas à me contacter pour contribuer, commenter, ...**
 
 * Alistair Cockburn : http://alistair.cockburn.us/7+Properties+of+Highly+Successful+Projects+from+Crystal+Clear
 
+* Claude Aubry (Auteur du livre francais Scrum) et son site [Scrum, Agilité et Rock'n roll](http://www.aubryconseil.com/)
+
 * Roman Pichler : https://www.romanpichler.com/tools/product-owner-guide/
 
 
