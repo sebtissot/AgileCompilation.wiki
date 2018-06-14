@@ -1,9 +1,8 @@
 Bienvenue sur **ma modeste compilation agile** (Agile, Lean) et bientôt peut-être **d'innovation sociale et environnementale !**
 
-Je ne veux pas remplacer Google (perso j'utilise [ecosia.org](http://www.ecosia.org)) ou encore remplacer la fonction "Add to favorite" de votre navigateur préféré mais simplement compiler les sites ou pratiques et outil que j'utilise...
+Je ne veux pas remplacer Google (d'ailleur, j'utilise plutot [ecosia.org](http://www.ecosia.org)) ou encore remplacer la fonction "Add to favorite" de votre navigateur préféré mais simplement compiler les notions, les prinipes, les pratiques, les sites et quelques technique liés de prés ou de loins a l'Agilité...
 
-**Je listerai donc les quelques notions et liens utiles pour moi, et donc peut-être utile pour vous.
-Bien sur, n'hésitez pas à me contacter pour contribuer, commenter, ...**
+**Bien sur, n'hésitez pas à me contacter pour contribuer, commenter, ...**
 
 #### Pour me joindre:
 * [LinkedIn](https://www.linkedin.com/in/sebtissot-agile/)
@@ -11,24 +10,27 @@ Bien sur, n'hésitez pas à me contacter pour contribuer, commenter, ...**
 * [Ma galerie photo 📷 ](https://www.flickr.com/photos/sebtis/)
 
 
-### Sommaire:
+## Sommaire:
 * Accueil : des liens, des références (pour l'instant un peu en vrac)
-* Les fondamentaux [Lean](./Lean) et [Agile](./Fondamentaux-Agile)
+* Les fondamentaux [Lean](./Lean) et [Agile](./1.-Fondamentaux-Agile)
 * [Une petite liste de pratiques et outils](./Techniques-et-outils)
 * Un début de fil conducteur pour mener une idée (cyclique il faut partir d'un point et s'arreter a un autre!)
+* Agilité de l'entreprise avec [Beyond Budgeting](./Beyond-Budgeting) et les principes décrits dans [Lean Entreprise](./Lean-Entreprise---Humble,-Molesky-&-O'Reilly)
 
 
 ***
 
-**Les communautés qui m'aident au quotidien:**
-* https://schoolofpo.com/meetups/
-* https://www.meetup.com/fr-FR/FlowCon-France-Meetup/
+## Les communautés qui m'aident au quotidien:**
 * https://enjoyagile.slack.com/home
+* https://www.meetup.com/fr-FR/FlowCon-France-Meetup/
+* https://schoolofpo.com/meetups/
+
+
 
 
 ***
 
-#### **Les coach agiles que j'ai croisé:**
+### **Les coach agiles que j'ai croisé:**
 * [Pablo Pernot](http://www.areyouagile.com)
 * [Dragos Dreptate](http://www.andwhatif.fr)
 * [Collectif Ajiro](http://ajiro.fr/articles/)
@@ -36,9 +38,7 @@ Bien sur, n'hésitez pas à me contacter pour contribuer, commenter, ...**
 * [Oeil de coach](http://www.oeildecoach.com/)
 * [EnjoyAgile](http://enjoyagile.com/)
 
-***
-
-#### **Blog de coachs "(re)connus"**
+### **Blog de coachs "(re)connus"**
 * Un de mes favoris, tant je trouve qu'il a une grande capacité à vulgariser ces propos et a être percutant (de nombreux coach dans le collectif [crisp.se](https://blog.crisp.se) valent le détour d'ailleur):
 [Henrik Kniberg](https://blog.crisp.se/author/henrikkniberg)
 
@@ -53,9 +53,9 @@ Bien sur, n'hésitez pas à me contacter pour contribuer, commenter, ...**
 
 ***
 
+### Blog de cabinet de conseil:**
 Un peu de pub gratis pour les boites qui ont un savoir faire dans le domaine:
-
-#### Blog de cabinet de conseil:**
+* [Mykelson Consulting](http://mykelson-consulting.com/)
 * [Wemanity](http://blog.wemanity.com)
 * [BeNext](http://www.areyouagile.com/pages/blogs.html)
 * http://blog.xebia.fr/
