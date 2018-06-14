@@ -50,7 +50,7 @@ Je ne veux pas remplacer Google (d'ailleur, j'utilise plutot [ecosia.org](http:/
 
 * Roman Pichler : https://www.romanpichler.com/tools/product-owner-guide/
 
-
+* Ben Linders https://www.benlinders.com/tools/agile-self-assessments/
 ***
 
 ### Blog de cabinet de conseil:**
