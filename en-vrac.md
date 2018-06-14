@@ -1,3 +1,6 @@
+Board trello a regarder
+https://trello.com/b/qKbWS2f9/new-agile-practice
+
 
 ## Prise de décision
 ### Mode de prise de décisions
