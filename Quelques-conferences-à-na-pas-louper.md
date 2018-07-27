@@ -7,6 +7,17 @@
 #### Agile france
 [2018](http://2018.conf.agile-france.org/)
 
+#### Agile Tour
+##### Agile Tour Paris
+http://world.agiletour.org/2018/index.html
+
+##### Agile Tour Rennes
+##### Agile Tour Bordeaux
+##### Agile Tour Lille
+##### Agile Tour Toulouse
+##### Agile Tour Sophia Antipolis
+
+
 ## Product
 ### Product Management
 
