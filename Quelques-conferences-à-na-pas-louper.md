@@ -7,6 +7,8 @@
 #### Agile Lean Europe
 https://agilelean.eu
 
+#### Agile Lean Ireland
+https://www.agileleanireland.org
 
 #### Agile france
 [2018](http://2018.conf.agile-france.org/)
