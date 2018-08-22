@@ -23,6 +23,9 @@ http://world.agiletour.org/2018/index.html
 ##### Agile Tour Toulouse
 ##### Agile Tour Sophia Antipolis
 
+### DEVOPS
+#### DevOps Enterprise Summit
+https://events.itrevolution.com/eur/
 
 ## Product
 ### Product Management
