@@ -1,3 +1,16 @@
+## Facilitation et Ateliers
+### Serious games
+* Product Box
+* Prune the tree
+* 20/20
+* Speed Boat
+* Remember the futur
+* ...
+
+### Quelques sites qui references les ateliers:
+[Ateliers collaboratifs](http://www.atelier-collaboratif.com/index.php)
+[Tastycupcake.org](http://tastycupcakes.org/)
+
 ## Creuser une idée de produit
 * Business Model Canvas / Lean Canvas
     Personellement, j'utilise le site d'Ash Maurya [LeanStack](http://www.leanstack.com)
