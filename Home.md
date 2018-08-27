@@ -1,4 +1,4 @@
-Bienvenue sur **ma modeste compilation agile** (Agile, Lean) et bientôt peut-être **d'innovation sociale et environnementale !**
+Bienvenue sur **ma compilation agile** (Agile, Lean) et bientôt peut-être **d'innovation sociale et environnementale !**
 
 Je ne veux pas remplacer Google (d'ailleur, j'utilise plutot [ecosia.org](http://www.ecosia.org)) ou encore remplacer la fonction "Add to favorite" de votre navigateur préféré mais simplement compiler les notions, les prinipes, les pratiques, les sites et quelques technique liés de prés ou de loins a l'Agilité...
 
@@ -58,12 +58,12 @@ Un peu de pub gratis pour les boites qui ont un savoir faire dans le domaine:
 * [Mykelson Consulting](http://mykelson-consulting.com/)
 * [Wemanity](http://blog.wemanity.com)
 * [BeNext](http://www.areyouagile.com/pages/blogs.html)
-* http://blog.xebia.fr/
-* https://blog.octo.com/
-* https://www.novencia.com/blog/
-* http://www.ux-republic.com/blog/
-* http://www.arolla.fr/blog/
-* ... je ne vais peut-être pas lister toutes les SSII 🌕 
+* [Xebia](http://blog.xebia.fr/)
+* [Octo](https://blog.octo.com/)
+* [Novencia](https://www.novencia.com/blog/)
+* [UX Republic](http://www.ux-republic.com/blog/)
+* [Arolla](http://www.arolla.fr/blog/)
+* ... je ne vais peut-être pas lister toutes les ESN du secteur !
 
 #### Blogs pour memoire
 * [Coach Agile - Francais](http://coach-agile.com)
