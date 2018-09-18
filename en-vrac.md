@@ -30,8 +30,11 @@ The tendency to be over-optimistic, overestimating favorable and pleasing outcom
 
 ## Fixed Mindset vs Growth Mindset
 
+## Core Protocols
+
+https://bloculus.com/core-protocols-1-les-bases/
+
 
 ## Entreprise libérée
 http://liberteetcie.com/
-
 
