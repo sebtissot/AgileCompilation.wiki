@@ -70,5 +70,7 @@ THE PRODUCT __{unique differentiator}__
 
 #### AARRR
 
+#### GOAL
+
 
 [Home](../)
