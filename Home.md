@@ -72,4 +72,5 @@ Un peu de pub gratis pour les boites qui ont un savoir faire dans le domaine:
 #### quelques sites des listes
 * Top Agile blogs: https://luis-goncalves.com/top-agile-blogs-2017/
 * Agile Games http://chrisdeniaud.com/wikiAGFr/index.php?title=Jeux
+* https://innolution.com/resources/glossary
 * in progress
