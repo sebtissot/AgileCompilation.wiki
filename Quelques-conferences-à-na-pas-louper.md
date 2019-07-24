@@ -1,3 +1,5 @@
+[Carte des conferences agiles dans le monde](https://www.easymapmaker.com/map/fa2ba77ceac2bf7a9224e198226fee18)
+
 ## Généralistes (Lean et Agile)
 ### FlowCon
 [ici](http://flowcon.fr/)
