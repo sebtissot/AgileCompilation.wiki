@@ -26,6 +26,7 @@ The tendency to rely too heavily, or "anchor", on one trait or piece of informat
 The tendency to do (or believe) things because many other people do (or believe) the same
 * Optimism bias
 The tendency to be over-optimistic, overestimating favorable and pleasing outcomes
+https://marketingmania.fr/biais-cognitifs/
 
 
 ## Fixed Mindset vs Growth Mindset
