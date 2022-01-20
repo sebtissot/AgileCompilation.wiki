@@ -5,6 +5,7 @@ Je ne veux pas remplacer Google (d'ailleur, j'utilise plutot [ecosia.org](http:/
 **Bien sur, n'hésitez pas à me contacter pour contribuer, commenter, ...**
 
 #### Pour me joindre:
+* [Site Notion](https://less-is-more.notion.site/Less-is-f668550eff3b4911aefe96f976f704a4)
 * [LinkedIn](https://www.linkedin.com/in/sebtissot-agile/)
 * [Cv en cours 📚 ](https://sebtissot.github.io/index.html)
 * [Ma galerie photo 📷 ](https://www.flickr.com/photos/sebtis/)
