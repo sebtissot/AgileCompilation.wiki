@@ -5,7 +5,7 @@ Je ne veux pas remplacer Google (d'ailleur, j'utilise plutot [ecosia.org](http:/
 **Bien sur, n'hésitez pas à me contacter pour contribuer, commenter, ...**
 
 #### Pour me joindre:
-* [Site Notion](https://less-is-more.notion.site/Less-is-f668550eff3b4911aefe96f976f704a4)
+* [Site Notion qui parle de transition](https://kaya-for-ever.notion.site/Une-fois-qu-on-sait-f668550eff3b4911aefe96f976f704a4?pvs=4)
 * [LinkedIn](https://www.linkedin.com/in/sebtissot-agile/)
 * [Cv en cours 📚 ](https://sebtissot.github.io/index.html)
 * [Ma galerie photo 📷 ](https://www.flickr.com/photos/sebtis/)
@@ -21,7 +21,7 @@ Je ne veux pas remplacer Google (d'ailleur, j'utilise plutot [ecosia.org](http:/
 
 ***
 
-## Les communautés qui m'aident au quotidien:**
+## Les communautés qui m'aident :**
 * https://enjoyagile.slack.com/home
 * https://www.meetup.com/fr-FR/FlowCon-France-Meetup/
 * https://schoolofpo.com/meetups/
